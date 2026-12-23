@@ -15,9 +15,9 @@ openHatter synthesizes closed ticks, off-beat open hats, rides, and held cymbal 
 | Air tail | 10 models (`909 Crisp`, `Anjuna Silk`, `Velvet Shimmer`, `Lo-Fi Crunch`, `808 Analog Metal`, `Bronze Shimmer`, `Trance Sizzle`, `Spectral Wash`, plus `Pulse Stack` and `Digital Metal`), 20 to 2400 ms decay, attack/hold/curve shaping, high-pass/low-pass filters, and stereo air width |
 | Bronze body & stick | 14-mode bronze cymbal bank and 4 shell resonators, fractional MIDI key tracking, 3 stick contacts (`Crisp Stick`, `Pedal Foot`, `Laser Tick`), and 1 to 5 micro-bounce strikes with spread, decay, pan, and humanization |
 | Amplitude envelope | Switch between `One-shot` playback and `Hold notes` ADSR sustaining until MIDI note-off (release up to 20 s) with draggable breakpoints |
-| Pattern & MIDI | Velocity response curve (0.25 to 4.0), host-grid-synced `1/8`, `1/16`, and `1/32` rolls, CC 7/74 defaults, right-click `Lock Param`, and right-click MIDI CC (0-127) mapping for parameters and editor buttons |
+| Pattern & MIDI | Velocity response curve (0.25 to 4.0), host-grid-synced `1/8`, `1/16`, and `1/32` rolls, pitch bend, sustain, CC 121 reset, CC 7/74 defaults, right-click `Lock Param`, and right-click MIDI CC (0-127) mapping for parameters and editor buttons |
 | Effects & Output | 4x oversampled Exciter (4 saturation types), parallel stereo compressor, gated FDN shimmer reverb, dotted-sixteenth stereo ping-pong echo, host-synced reverse swell, stereo width, note-snapped 3-band EQ (+/-12 dB), and brickwall limiter |
-| Routing & presets | 112 factory presets across 13 styles (Uplifting, Rolling, Progressive, Psy, Tech, Classic, House, Garage, Breaks, Electro, Dub, Minimal, Hard Dance), main stereo output plus optional `Air`, `Chick`, and `Reverb` auxiliary buses, 0 samples latency, Undo/Redo, A/B compare, `Lock in` cached playback, and `Drag WAV` export |
+| Routing & presets | 112 factory presets across 13 styles (Uplifting, Rolling, Progressive, Psy, Tech, Classic, House, Garage, Breaks, Electro, Dub, Minimal, Hard Dance), Patch Library browser, Setup / Extended Settings, Hover info bar, main stereo output plus optional `Air`, `Chick`, and `Reverb` auxiliary buses, 0 samples latency, Undo/Redo, A/B compare, `Lock in` cached playback, and `Drag WAV` export |
 
 User presets save to `Documents/Alan Marcero/openHatter/Presets` with search and favorites in the preset browser.
 
@@ -38,6 +38,7 @@ Install with [OpenVST Manager](https://github.com/alanmarcero/alan-m-OpenVSTMana
 For manual installation on Windows x64, download `openHatter-Windows.zip` from the [latest GitHub Release](https://github.com/alanmarcero/openHatter-releases/releases/latest), extract it, and copy the formats you use into standard system plugin directories:
 
 - VST3 (`openHatter.vst3`): `C:\Program Files\Common Files\VST3`
+- CLAP (`openHatter.clap`): `C:\Program Files\Common Files\CLAP`
 - LV2 (`openHatter.lv2`): `C:\Program Files\Common Files\LV2`
 - Standalone (`openHatter.exe`): run from any folder
 
