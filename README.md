@@ -17,7 +17,7 @@ openHatter synthesizes closed ticks, off-beat open hats, rides, and held cymbal 
 | Amplitude envelope | Switch between `One-shot` playback and `Hold notes` ADSR sustaining until MIDI note-off (release up to 20 s) with draggable breakpoints |
 | Pattern & MIDI | Velocity response curve (0.25 to 4.0), host-grid-synced `1/8`, `1/16`, and `1/32` rolls, pitch bend, sustain, CC 121 reset, CC 7/74 defaults, right-click `Lock Param`, and right-click MIDI CC (0-127) mapping for parameters and editor buttons |
 | Effects & Output | 4x oversampled Exciter (4 saturation types), parallel stereo compressor, gated FDN shimmer reverb, dotted-sixteenth stereo ping-pong echo, host-synced reverse swell, stereo width, note-snapped 3-band EQ (+/-12 dB), and brickwall limiter |
-| Routing & presets | 112 factory presets across 13 styles (Uplifting, Rolling, Progressive, Psy, Tech, Classic, House, Garage, Breaks, Electro, Dub, Minimal, Hard Dance), Patch Library browser, Setup / Extended Settings, Hover info bar, main stereo output plus optional `Air`, `Chick`, and `Reverb` auxiliary buses, 0 samples latency, Undo/Redo, A/B compare, `Lock in` cached playback, and `Drag WAV` export |
+| Routing & presets | 112 factory presets across 13 styles (Uplifting, Rolling, Progressive, Psy, Tech, Classic, House, Garage, Breaks, Electro, Dub, Minimal, Hard Dance), Patch Library browser, Setup / Extended Settings, Hover info bar, main stereo output plus optional `Air`, `Chick`, and `Reverb` auxiliary buses, 0 samples latency, Undo/Redo, A/B compare, and `Lock in`, which keeps a rendered hit for `Drag WAV` export |
 
 User presets save to `Documents/Alan Marcero/openHatter/Presets` with search and favorites in the preset browser.
 
